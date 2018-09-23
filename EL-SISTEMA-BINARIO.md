@@ -18,8 +18,8 @@
 * Suma binaria <> suma lógica (OR).
 * Resta binaria en Complemento a uno: (3-2=1; (011+101)=(1)000 + 1 = 0001. 
 * Resta binaria en Complemento a dos: (3-2=1); (011+(101+1)=(1)0001.  
-### CrocoClips. 
-### MineCraft: 
+### Prácticas con CrocoClips. 
+### Prácticas con puertas lógicas bajo MineCraft: 
 * Un reloj digital de 12h:Un Pc de 4bits: [ http://www.youtube.com/watch?v=mr6w_Vw6jjw]( http://www.youtube.com/watch?v=mr6w_Vw6jjw)
 * Un Pc de 4bits:[ http://www.youtube.com/watch?v=mr6w_Vw6jjw]( http://www.youtube.com/watch?v=mr6w_Vw6jjw)
 * http://www.eloraam.com/
