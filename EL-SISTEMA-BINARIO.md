@@ -17,7 +17,7 @@
 * SI (Buffer), NOT (inversora), AND (salida=a*b), OR (salida=a+b). 
 * NOR (salida=(a+b)´=a´*b´) , NAND (salida= (a*b)´= a´+b´), XOR (salida=a´b+ab´), XNOR (salida=ab+a´b´)
 * Suma binaria <> suma lógica (OR).
-* Resta binaria en Complemento a uno: (3-2=1; (011+101)=(1)000 + 1 = 0001. 
+* Resta binaria en Complemento a uno: 3-2=1; (011+101)=(1)000 + 1 = 0001. 
 * Resta binaria en Complemento a dos: (3-2=1); (011+(101+1)=(1)0001.  
 
 ### Prácticas con CrocoClips. 
