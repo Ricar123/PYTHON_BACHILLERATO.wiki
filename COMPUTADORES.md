@@ -15,6 +15,11 @@ Arquitectura
 ### SOFTWARE:
  Libre/propietario.
 
+### CPU
+### MEMORIA
+### HD
+### PLACAS
+### PERIFÉRICOS
 
 
 
