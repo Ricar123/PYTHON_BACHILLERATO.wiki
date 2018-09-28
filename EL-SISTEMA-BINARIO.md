@@ -1,4 +1,4 @@
-### Sistemas de numeración. 
+### Sistemas de numeración: 
 * El sistema decimal: {0,1,2,3,4,5,6,7,8,9}
 * El sistema binario: {0,1}
 * El bit: On/Off. 
@@ -11,9 +11,9 @@
 * 1024 * 1024 * 1024 * 1024                       = 1TB (1 billón de Bytes)`
 * 1PB (`mil billones), 1EB (un trillón, 1ZB (mil trillones)
 
-### ASCII Y UNICODE.
+### ASCII y UNICODE.
 
-### PUERTAS LÓGICAS.
+### Puertas Lógicas:
 * SI (Buffer), NOT (inversora), AND (salida=a*b), OR (salida=a+b). 
 * NOR (salida=(a+b)´=a´*b´) , NAND (salida= (a*b)´= a´+b´), XOR (salida=a´b+ab´), XNOR (salida=ab+a´b´)
 * Suma binaria <> suma lógica (OR).
