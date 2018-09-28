@@ -12,13 +12,16 @@
 * 1PB (`mil billones), 1EB (un trillón, 1ZB (mil trillones)
 
 ### ASCII Y UNICODE.
+
 ### PUERTAS LÓGICAS.
 * SI (Buffer), NOT (inversora), AND (salida=a*b), OR (salida=a+b). 
 * NOR (salida=(a+b)´=a´*b´) , NAND (salida= (a*b)´= a´+b´), XOR (salida=a´b+ab´), XNOR (salida=ab+a´b´)
 * Suma binaria <> suma lógica (OR).
 * Resta binaria en Complemento a uno: (3-2=1; (011+101)=(1)000 + 1 = 0001. 
 * Resta binaria en Complemento a dos: (3-2=1); (011+(101+1)=(1)0001.  
+
 ### Prácticas con CrocoClips. 
+
 ### Prácticas con puertas lógicas bajo MineCraft: 
 * Un reloj digital de 12h:Un Pc de 4bits: [ http://www.youtube.com/watch?v=mr6w_Vw6jjw]( http://www.youtube.com/watch?v=mr6w_Vw6jjw)
 * Un Pc de 4bits:[ http://www.youtube.com/watch?v=mr6w_Vw6jjw]( http://www.youtube.com/watch?v=mr6w_Vw6jjw)
