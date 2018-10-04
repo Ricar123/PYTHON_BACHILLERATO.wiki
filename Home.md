@@ -1,5 +1,7 @@
+Contenidos de TIC con Ricardo en el blog:
 [ticbac.blogspot.com.es](http://ticbac.blogspot.com/)
 
+ÍNDICE DE CONTENIDOS DE ESTA MATERIA: 
 ### BLOQUE 1: PROGRAMACIÓN COMPUTACIONAL. 
 1. SISTEMA BINARIO. BIT. BYTE. 
 1. PUERTAS LÓGICAS. SUMA Y RESTA BINARIA. 
