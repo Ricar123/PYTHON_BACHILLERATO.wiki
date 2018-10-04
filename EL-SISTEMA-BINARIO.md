@@ -20,6 +20,11 @@
 * Resta binaria en Complemento a uno: 3-2=1; (011+101)=(1)000 + 1 = 0001. 
 * Resta binaria en Complemento a dos: (3-2=1); (011+(101+1)=(1)0001.  
 
+### El transistor.
+ * Materiales conductores, aislantes y semiconductores.
+ * El diodo.
+ * El transistor. Interruptor/Amplificador.
+
 ### Prácticas con CrocoClips. 
 
 ### Prácticas con puertas lógicas bajo MineCraft: 
